@@ -563,6 +563,10 @@ main.container {
   word-break: keep-all;
 }
 
+.portfolio-career-detail + .portfolio-career-detail {
+  margin-top: 1.8rem;
+}
+
 .portfolio-career-heading,
 .portfolio-experience-heading {
   margin-bottom: 1.4rem;
